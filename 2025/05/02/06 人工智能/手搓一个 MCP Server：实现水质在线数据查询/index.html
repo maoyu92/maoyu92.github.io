@@ -8,7 +8,7 @@
 <head>
   <meta charset="UTF-8">
   <link rel="apple-touch-icon" sizes="76x76" href="/img/icon.png">
-  <link rel="icon" href="/img/icon.png">
+  <link rel="icon" href="/wt/mark.svg">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, shrink-to-fit=no">
   <meta http-equiv="x-ua-compatible" content="ie=edge">
   
@@ -16,21 +16,21 @@
   
   <meta name="theme-color" content="#2f4154">
   <meta name="author" content="陈文茂">
-  <meta name="keywords" content="python,eco">
+  <meta name="keywords" content="陈文茂,文茂Talk,AI,独立开发,环境咨询,GIS">
   <meta name="referrer" content="no-referrer" />
   
     <meta name="description" content="随着人工智能技术的快速发展，如何将大语言模型（LLM）与实际业务场景结合，提供精准、可控的服务成为一个热门话题。MCP（Model Context Protocol）作为一种开放协议，为应用程序向 LLM 提供标准化的上下文接口，极大地简化了这一过程。本文将以构建一个水质在线查询 MCP 服务为例，手把手带你从零开始实现一个功能强大且实用的 MCP Server。通过这个过程，你将深入理解 M">
 <meta property="og:type" content="article">
 <meta property="og:title" content="手搓第一个 MCP Server：实现水质在线数据查询">
 <meta property="og:url" content="https://maoyu92.github.io/2025/05/02/06%20%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/%E6%89%8B%E6%90%93%E4%B8%80%E4%B8%AA%20MCP%20Server%EF%BC%9A%E5%AE%9E%E7%8E%B0%E6%B0%B4%E8%B4%A8%E5%9C%A8%E7%BA%BF%E6%95%B0%E6%8D%AE%E6%9F%A5%E8%AF%A2/index.html">
-<meta property="og:site_name" content="wallflowers">
+<meta property="og:site_name" content="文茂Talk">
 <meta property="og:description" content="随着人工智能技术的快速发展，如何将大语言模型（LLM）与实际业务场景结合，提供精准、可控的服务成为一个热门话题。MCP（Model Context Protocol）作为一种开放协议，为应用程序向 LLM 提供标准化的上下文接口，极大地简化了这一过程。本文将以构建一个水质在线查询 MCP 服务为例，手把手带你从零开始实现一个功能强大且实用的 MCP Server。通过这个过程，你将深入理解 M">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://gitee.com/chenwenmao/picbed/raw/master/img/%E5%B1%80%E9%83%A8%E6%88%AA%E5%8F%96_20250501_115802.png">
 <meta property="og:image" content="https://gitee.com/chenwenmao/picbed/raw/master/img/%E5%B1%80%E9%83%A8%E6%88%AA%E5%8F%96_20250502_170756.png">
 <meta property="article:published_time" content="2025-05-02T09:46:00.000Z">
 <meta property="article:modified_time" content="2025-05-02T09:46:00.000Z">
-<meta property="article:author" content="wenmao">
+<meta property="article:author" content="陈文茂">
 <meta property="article:tag" content="python">
 <meta property="article:tag" content="AIGC">
 <meta property="article:tag" content="mcp">
@@ -38,7 +38,7 @@
 <meta name="twitter:image" content="https://gitee.com/chenwenmao/picbed/raw/master/img/%E5%B1%80%E9%83%A8%E6%88%AA%E5%8F%96_20250501_115802.png">
   
   
-  <title>手搓第一个 MCP Server：实现水质在线数据查询 - wallflowers</title>
+  <title>手搓第一个 MCP Server：实现水质在线数据查询 - 文茂Talk</title>
 
   <link  rel="stylesheet" href="https://lib.baomitu.com/twitter-bootstrap/4.6.1/css/bootstrap.min.css" />
 
@@ -142,7 +142,7 @@
   <nav id="navbar" class="navbar fixed-top  navbar-expand-lg navbar-dark scrolling-navbar">
   <div class="container">
     <a class="navbar-brand" href="/">
-      <strong>wallflowers</strong>
+      <strong>文茂Talk</strong>
     </a>
 
     <button id="navbar-toggler-btn" class="navbar-toggler" type="button" data-toggle="collapse"
@@ -163,6 +163,30 @@
               <a class="nav-link" href="/" target="_self">
                 <i class="iconfont icon-home-fill"></i>
                 <span>首页</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/columns/" target="_self">
+                
+                <span>专栏</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/portfolio/" target="_self">
+                
+                <span>作品集</span>
               </a>
             </li>
           
@@ -208,9 +232,9 @@
           
           
             <li class="nav-item">
-              <a class="nav-link" href="/about/" target="_self">
+              <a class="nav-link" href="/author/" target="_self">
                 <i class="iconfont icon-user-fill"></i>
-                <span>关于</span>
+                <span>关于我</span>
               </a>
             </li>
           

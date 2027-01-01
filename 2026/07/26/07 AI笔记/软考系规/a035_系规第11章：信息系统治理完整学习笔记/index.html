@@ -8,7 +8,7 @@
 <head>
   <meta charset="UTF-8">
   <link rel="apple-touch-icon" sizes="76x76" href="/img/icon.png">
-  <link rel="icon" href="/img/icon.png">
+  <link rel="icon" href="/wt/mark.svg">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, shrink-to-fit=no">
   <meta http-equiv="x-ua-compatible" content="ie=edge">
   
@@ -16,14 +16,14 @@
   
   <meta name="theme-color" content="#2f4154">
   <meta name="author" content="陈文茂">
-  <meta name="keywords" content="python,eco">
+  <meta name="keywords" content="陈文茂,文茂Talk,AI,独立开发,环境咨询,GIS">
   <meta name="referrer" content="no-referrer" />
   
     <meta name="description" content="学习目标IT治理解决“谁对IT决策、价值和风险负责”，IT审计解决“如何用独立证据验证目标与控制是否实现”。本章把二者连在一起，形成决策—执行—监督—改进闭环。 这是“系规学习”的第8期。第11章管理清单多，但逻辑明确：前半讲治理，后半讲审计。案例题经常让你判断某项工作属于哪类治理任务、审计方法或审计阶段。 本章地图：治理负责把方向，审计负责做验证 11.1.1 IT治理基础：定义、目标、价值与管">
 <meta property="og:type" content="article">
 <meta property="og:title" content="系规第11章：信息系统治理完整学习笔记">
 <meta property="og:url" content="https://maoyu92.github.io/2026/07/26/07%20AI%E7%AC%94%E8%AE%B0/%E8%BD%AF%E8%80%83%E7%B3%BB%E8%A7%84/a035_%E7%B3%BB%E8%A7%84%E7%AC%AC11%E7%AB%A0%EF%BC%9A%E4%BF%A1%E6%81%AF%E7%B3%BB%E7%BB%9F%E6%B2%BB%E7%90%86%E5%AE%8C%E6%95%B4%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/index.html">
-<meta property="og:site_name" content="wallflowers">
+<meta property="og:site_name" content="文茂Talk">
 <meta property="og:description" content="学习目标IT治理解决“谁对IT决策、价值和风险负责”，IT审计解决“如何用独立证据验证目标与控制是否实现”。本章把二者连在一起，形成决策—执行—监督—改进闭环。 这是“系规学习”的第8期。第11章管理清单多，但逻辑明确：前半讲治理，后半讲审计。案例题经常让你判断某项工作属于哪类治理任务、审计方法或审计阶段。 本章地图：治理负责把方向，审计负责做验证 11.1.1 IT治理基础：定义、目标、价值与管">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://maoyu92.github.io/uploads/ai-notes/a035/7ae904d90493ff6e.png">
@@ -31,13 +31,13 @@
 <meta property="og:image" content="https://maoyu92.github.io/uploads/ai-notes/a035/32a24915f4c642cd.png">
 <meta property="article:published_time" content="2026-07-26T02:32:00.000Z">
 <meta property="article:modified_time" content="2026-07-26T02:32:00.000Z">
-<meta property="article:author" content="wenmao">
-<meta property="article:tag" content="python,eco">
+<meta property="article:author" content="陈文茂">
+<meta property="article:tag" content="陈文茂,文茂Talk,AI,独立开发,环境咨询,GIS">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://maoyu92.github.io/uploads/ai-notes/a035/7ae904d90493ff6e.png">
   
   
-  <title>系规第11章：信息系统治理完整学习笔记 - wallflowers</title>
+  <title>系规第11章：信息系统治理完整学习笔记 - 文茂Talk</title>
 
   <link  rel="stylesheet" href="https://lib.baomitu.com/twitter-bootstrap/4.6.1/css/bootstrap.min.css" />
 
@@ -141,7 +141,7 @@
   <nav id="navbar" class="navbar fixed-top  navbar-expand-lg navbar-dark scrolling-navbar">
   <div class="container">
     <a class="navbar-brand" href="/">
-      <strong>wallflowers</strong>
+      <strong>文茂Talk</strong>
     </a>
 
     <button id="navbar-toggler-btn" class="navbar-toggler" type="button" data-toggle="collapse"
@@ -162,6 +162,30 @@
               <a class="nav-link" href="/" target="_self">
                 <i class="iconfont icon-home-fill"></i>
                 <span>首页</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/columns/" target="_self">
+                
+                <span>专栏</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/portfolio/" target="_self">
+                
+                <span>作品集</span>
               </a>
             </li>
           
@@ -207,9 +231,9 @@
           
           
             <li class="nav-item">
-              <a class="nav-link" href="/about/" target="_self">
+              <a class="nav-link" href="/author/" target="_self">
                 <i class="iconfont icon-user-fill"></i>
-                <span>关于</span>
+                <span>关于我</span>
               </a>
             </li>
           
@@ -649,9 +673,9 @@
                   <article class="post-prev col-6">
                     
                     
-                      <a href="/2026/07/26/07%20AI%E7%AC%94%E8%AE%B0/%E8%BD%AF%E8%80%83%E7%B3%BB%E8%A7%84/a033_%E7%B3%BB%E8%A7%84%E7%AC%AC13%E7%AB%A0%EF%BC%9A%E4%BA%BA%E5%91%98%E7%AE%A1%E7%90%86%E5%AE%8C%E6%95%B4%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/" title="系规第13章：人员管理完整学习笔记">
+                      <a href="/2026/07/26/07%20AI%E7%AC%94%E8%AE%B0/%E8%BD%AF%E8%80%83%E7%B3%BB%E8%A7%84/a034_%E7%B3%BB%E8%A7%84%E7%AC%AC12%E7%AB%A0%EF%BC%9A%E4%BF%A1%E6%81%AF%E7%B3%BB%E7%BB%9F%E6%9C%8D%E5%8A%A1%E7%AE%A1%E7%90%86%E5%AE%8C%E6%95%B4%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/" title="系规第12章：信息系统服务管理完整学习笔记">
                         <i class="iconfont icon-arrowleft"></i>
-                        <span class="hidden-mobile">系规第13章：人员管理完整学习笔记</span>
+                        <span class="hidden-mobile">系规第12章：信息系统服务管理完整学习笔记</span>
                         <span class="visible-mobile">上一篇</span>
                       </a>
                     

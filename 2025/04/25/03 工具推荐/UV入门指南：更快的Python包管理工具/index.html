@@ -8,7 +8,7 @@
 <head>
   <meta charset="UTF-8">
   <link rel="apple-touch-icon" sizes="76x76" href="/img/icon.png">
-  <link rel="icon" href="/img/icon.png">
+  <link rel="icon" href="/wt/mark.svg">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, shrink-to-fit=no">
   <meta http-equiv="x-ua-compatible" content="ie=edge">
   
@@ -16,14 +16,14 @@
   
   <meta name="theme-color" content="#2f4154">
   <meta name="author" content="陈文茂">
-  <meta name="keywords" content="python,eco">
+  <meta name="keywords" content="陈文茂,文茂Talk,AI,独立开发,环境咨询,GIS">
   <meta name="referrer" content="no-referrer" />
   
     <meta name="description" content="什么是 UV？UV 是一款由 Rust 编写的现代化 Python 包管理工具，凭借其惊人的性能和直观的用户体验迅速崭露头角。作为传统 pip 的强力替代品，UV 不仅提供了极速的依赖解析能力，还带来了更智能的包管理体验和全方位的项目环境控制。还有他是学习 python 构建 mcp 的基础。 UV 的核心优势 ✨ 极速安装：相比传统工具，依赖解析和包安装速度提升 10-100 倍 一站式解">
 <meta property="og:type" content="article">
 <meta property="og:title" content="UV入门指南：更快的Python包管理工具实践">
 <meta property="og:url" content="https://maoyu92.github.io/2025/04/25/03%20%E5%B7%A5%E5%85%B7%E6%8E%A8%E8%8D%90/UV%E5%85%A5%E9%97%A8%E6%8C%87%E5%8D%97%EF%BC%9A%E6%9B%B4%E5%BF%AB%E7%9A%84Python%E5%8C%85%E7%AE%A1%E7%90%86%E5%B7%A5%E5%85%B7/index.html">
-<meta property="og:site_name" content="wallflowers">
+<meta property="og:site_name" content="文茂Talk">
 <meta property="og:description" content="什么是 UV？UV 是一款由 Rust 编写的现代化 Python 包管理工具，凭借其惊人的性能和直观的用户体验迅速崭露头角。作为传统 pip 的强力替代品，UV 不仅提供了极速的依赖解析能力，还带来了更智能的包管理体验和全方位的项目环境控制。还有他是学习 python 构建 mcp 的基础。 UV 的核心优势 ✨ 极速安装：相比传统工具，依赖解析和包安装速度提升 10-100 倍 一站式解">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://gitee.com/chenwenmao/picbed/raw/master/img/%E5%B1%80%E9%83%A8%E6%88%AA%E5%8F%96_20250425_164457.png">
@@ -32,13 +32,13 @@
 <meta property="og:image" content="https://gitee.com/chenwenmao/picbed/raw/master/img/20250425222008187.png">
 <meta property="article:published_time" content="2025-04-25T08:11:00.000Z">
 <meta property="article:modified_time" content="2025-04-25T08:11:00.000Z">
-<meta property="article:author" content="wenmao">
+<meta property="article:author" content="陈文茂">
 <meta property="article:tag" content="python">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://gitee.com/chenwenmao/picbed/raw/master/img/%E5%B1%80%E9%83%A8%E6%88%AA%E5%8F%96_20250425_164457.png">
   
   
-  <title>UV入门指南：更快的Python包管理工具实践 - wallflowers</title>
+  <title>UV入门指南：更快的Python包管理工具实践 - 文茂Talk</title>
 
   <link  rel="stylesheet" href="https://lib.baomitu.com/twitter-bootstrap/4.6.1/css/bootstrap.min.css" />
 
@@ -142,7 +142,7 @@
   <nav id="navbar" class="navbar fixed-top  navbar-expand-lg navbar-dark scrolling-navbar">
   <div class="container">
     <a class="navbar-brand" href="/">
-      <strong>wallflowers</strong>
+      <strong>文茂Talk</strong>
     </a>
 
     <button id="navbar-toggler-btn" class="navbar-toggler" type="button" data-toggle="collapse"
@@ -163,6 +163,30 @@
               <a class="nav-link" href="/" target="_self">
                 <i class="iconfont icon-home-fill"></i>
                 <span>首页</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/columns/" target="_self">
+                
+                <span>专栏</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/portfolio/" target="_self">
+                
+                <span>作品集</span>
               </a>
             </li>
           
@@ -208,9 +232,9 @@
           
           
             <li class="nav-item">
-              <a class="nav-link" href="/about/" target="_self">
+              <a class="nav-link" href="/author/" target="_self">
                 <i class="iconfont icon-user-fill"></i>
-                <span>关于</span>
+                <span>关于我</span>
               </a>
             </li>
           
@@ -428,7 +452,6 @@
 <li>[Cherry Studio 入门 MCP：为你的大模型插上翅膀]<a target="_blank" rel="noopener" href="https://mp.weixin.qq.com/s/tWTBpoQ3ER_P2ZQhGKyjqg">https://mp.weixin.qq.com/s/tWTBpoQ3ER_P2ZQhGKyjqg</a></li>
 </ul>
 <h2 id="BY"><a href="#BY" class="headerlink" title="BY"></a>BY</h2><p>如有帮助，请收藏点赞<br>微信公众号：环境猫 er<br>CSDN : 细节处有神明<br>个人博客：<a href="https://maoyu92.github.io/">https://maoyu92.github.io/</a> </p>
-<p>Ping 192.168.30.21<br>Ping 192.168.30.22</p>
 
                 
               </div>

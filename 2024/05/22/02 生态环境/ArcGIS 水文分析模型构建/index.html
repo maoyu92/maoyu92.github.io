@@ -8,7 +8,7 @@
 <head>
   <meta charset="UTF-8">
   <link rel="apple-touch-icon" sizes="76x76" href="/img/icon.png">
-  <link rel="icon" href="/img/icon.png">
+  <link rel="icon" href="/wt/mark.svg">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, shrink-to-fit=no">
   <meta http-equiv="x-ua-compatible" content="ie=edge">
   
@@ -16,14 +16,14 @@
   
   <meta name="theme-color" content="#2f4154">
   <meta name="author" content="陈文茂">
-  <meta name="keywords" content="python,eco">
+  <meta name="keywords" content="陈文茂,文茂Talk,AI,独立开发,环境咨询,GIS">
   <meta name="referrer" content="no-referrer" />
   
     <meta name="description" content="前言在地理信息系统（GIS）领域，水文分析是一项至关重要的任务，它涉及到对地表水流动路径、河流网络、流域划分等关键水文特征分析。这些分析对于水资源管理、洪水预警、环境规划以及城市排水系统设计等众多领域都具有重要的应用价值。 本文旨在探讨ArcGIS中水文分析的全过程，并展示如何构建一个可复用的水文分析模型。通过本文的学习和实践，读者将能够深入了解ArcGIS在水文分析方面的应用，掌握从数据预处">
 <meta property="og:type" content="article">
 <meta property="og:title" content="详解ArcGIS 水文分析模型构建">
 <meta property="og:url" content="https://maoyu92.github.io/2024/05/22/02%20%E7%94%9F%E6%80%81%E7%8E%AF%E5%A2%83/ArcGIS%20%E6%B0%B4%E6%96%87%E5%88%86%E6%9E%90%E6%A8%A1%E5%9E%8B%E6%9E%84%E5%BB%BA/index.html">
-<meta property="og:site_name" content="wallflowers">
+<meta property="og:site_name" content="文茂Talk">
 <meta property="og:description" content="前言在地理信息系统（GIS）领域，水文分析是一项至关重要的任务，它涉及到对地表水流动路径、河流网络、流域划分等关键水文特征分析。这些分析对于水资源管理、洪水预警、环境规划以及城市排水系统设计等众多领域都具有重要的应用价值。 本文旨在探讨ArcGIS中水文分析的全过程，并展示如何构建一个可复用的水文分析模型。通过本文的学习和实践，读者将能够深入了解ArcGIS在水文分析方面的应用，掌握从数据预处">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://gitee.com/chenwenmao/picbed/raw/master/img/202405221924998.png">
@@ -67,15 +67,15 @@
 <meta property="og:image" content="https://gitee.com/chenwenmao/picbed/raw/master/img/202405231040644.png">
 <meta property="article:published_time" content="2024-05-22T06:01:00.000Z">
 <meta property="article:modified_time" content="2024-05-22T06:01:00.000Z">
-<meta property="article:author" content="wenmao">
+<meta property="article:author" content="陈文茂">
 <meta property="article:tag" content="用心长文">
-<meta property="article:tag" content="arcgis">
 <meta property="article:tag" content="水文分析">
+<meta property="article:tag" content="arcgis">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://gitee.com/chenwenmao/picbed/raw/master/img/202405221924998.png">
   
   
-  <title>详解ArcGIS 水文分析模型构建 - wallflowers</title>
+  <title>详解ArcGIS 水文分析模型构建 - 文茂Talk</title>
 
   <link  rel="stylesheet" href="https://lib.baomitu.com/twitter-bootstrap/4.6.1/css/bootstrap.min.css" />
 
@@ -179,7 +179,7 @@
   <nav id="navbar" class="navbar fixed-top  navbar-expand-lg navbar-dark scrolling-navbar">
   <div class="container">
     <a class="navbar-brand" href="/">
-      <strong>wallflowers</strong>
+      <strong>文茂Talk</strong>
     </a>
 
     <button id="navbar-toggler-btn" class="navbar-toggler" type="button" data-toggle="collapse"
@@ -200,6 +200,30 @@
               <a class="nav-link" href="/" target="_self">
                 <i class="iconfont icon-home-fill"></i>
                 <span>首页</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/columns/" target="_self">
+                
+                <span>专栏</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/portfolio/" target="_self">
+                
+                <span>作品集</span>
               </a>
             </li>
           
@@ -245,9 +269,9 @@
           
           
             <li class="nav-item">
-              <a class="nav-link" href="/about/" target="_self">
+              <a class="nav-link" href="/author/" target="_self">
                 <i class="iconfont icon-user-fill"></i>
-                <span>关于</span>
+                <span>关于我</span>
               </a>
             </li>
           
@@ -444,9 +468,9 @@
       
         <a href="/tags/%E7%94%A8%E5%BF%83%E9%95%BF%E6%96%87/" class="print-no-link">#用心长文</a>
       
-        <a href="/tags/arcgis/" class="print-no-link">#arcgis</a>
-      
         <a href="/tags/%E6%B0%B4%E6%96%87%E5%88%86%E6%9E%90/" class="print-no-link">#水文分析</a>
+      
+        <a href="/tags/arcgis/" class="print-no-link">#arcgis</a>
       
     </div>
   

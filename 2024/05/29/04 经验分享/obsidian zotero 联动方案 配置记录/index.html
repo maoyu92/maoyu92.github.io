@@ -8,7 +8,7 @@
 <head>
   <meta charset="UTF-8">
   <link rel="apple-touch-icon" sizes="76x76" href="/img/icon.png">
-  <link rel="icon" href="/img/icon.png">
+  <link rel="icon" href="/wt/mark.svg">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, shrink-to-fit=no">
   <meta http-equiv="x-ua-compatible" content="ie=edge">
   
@@ -16,14 +16,14 @@
   
   <meta name="theme-color" content="#2f4154">
   <meta name="author" content="陈文茂">
-  <meta name="keywords" content="python,eco">
+  <meta name="keywords" content="陈文茂,文茂Talk,AI,独立开发,环境咨询,GIS">
   <meta name="referrer" content="no-referrer" />
   
     <meta name="description" content="前言Obsidian 和 zotero 都是非常好用的开源软件，两个软件能做到无缝联动也是很多人的想法，文献笔记可以丝滑的放进 obsidian 中，那多好，网上有很多教程，但能够一步到位讲清楚的很少。我也踩了很多坑才完成部署，希望本文能帮你少走弯路。搭建 zotero 与 Obsidian 联动部署的目的是让我们更加专注做笔记，从来回折腾笔记中抽离出来，让我们更加沉浸的阅读和总结。 操作步骤">
 <meta property="og:type" content="article">
 <meta property="og:title" content="obsidian zotero 联动方案 配置记录">
 <meta property="og:url" content="https://maoyu92.github.io/2024/05/29/04%20%E7%BB%8F%E9%AA%8C%E5%88%86%E4%BA%AB/obsidian%20zotero%20%E8%81%94%E5%8A%A8%E6%96%B9%E6%A1%88%20%E9%85%8D%E7%BD%AE%E8%AE%B0%E5%BD%95/index.html">
-<meta property="og:site_name" content="wallflowers">
+<meta property="og:site_name" content="文茂Talk">
 <meta property="og:description" content="前言Obsidian 和 zotero 都是非常好用的开源软件，两个软件能做到无缝联动也是很多人的想法，文献笔记可以丝滑的放进 obsidian 中，那多好，网上有很多教程，但能够一步到位讲清楚的很少。我也踩了很多坑才完成部署，希望本文能帮你少走弯路。搭建 zotero 与 Obsidian 联动部署的目的是让我们更加专注做笔记，从来回折腾笔记中抽离出来，让我们更加沉浸的阅读和总结。 操作步骤">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://gitee.com/chenwenmao/picbed/raw/master/img/202405311730349.png">
@@ -40,7 +40,7 @@
 <meta property="og:image" content="https://gitee.com/chenwenmao/picbed/raw/master/img/202406010905743.png">
 <meta property="article:published_time" content="2024-05-29T09:46:00.000Z">
 <meta property="article:modified_time" content="2024-05-29T09:46:00.000Z">
-<meta property="article:author" content="wenmao">
+<meta property="article:author" content="陈文茂">
 <meta property="article:tag" content="经验分享">
 <meta property="article:tag" content="obsidian">
 <meta property="article:tag" content="Zotero">
@@ -48,7 +48,7 @@
 <meta name="twitter:image" content="https://gitee.com/chenwenmao/picbed/raw/master/img/202405311730349.png">
   
   
-  <title>obsidian zotero 联动方案 配置记录 - wallflowers</title>
+  <title>obsidian zotero 联动方案 配置记录 - 文茂Talk</title>
 
   <link  rel="stylesheet" href="https://lib.baomitu.com/twitter-bootstrap/4.6.1/css/bootstrap.min.css" />
 
@@ -152,7 +152,7 @@
   <nav id="navbar" class="navbar fixed-top  navbar-expand-lg navbar-dark scrolling-navbar">
   <div class="container">
     <a class="navbar-brand" href="/">
-      <strong>wallflowers</strong>
+      <strong>文茂Talk</strong>
     </a>
 
     <button id="navbar-toggler-btn" class="navbar-toggler" type="button" data-toggle="collapse"
@@ -173,6 +173,30 @@
               <a class="nav-link" href="/" target="_self">
                 <i class="iconfont icon-home-fill"></i>
                 <span>首页</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/columns/" target="_self">
+                
+                <span>专栏</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/portfolio/" target="_self">
+                
+                <span>作品集</span>
               </a>
             </li>
           
@@ -218,9 +242,9 @@
           
           
             <li class="nav-item">
-              <a class="nav-link" href="/about/" target="_self">
+              <a class="nav-link" href="/author/" target="_self">
                 <i class="iconfont icon-user-fill"></i>
-                <span>关于</span>
+                <span>关于我</span>
               </a>
             </li>
           

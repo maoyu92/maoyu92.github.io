@@ -8,7 +8,7 @@
 <head>
   <meta charset="UTF-8">
   <link rel="apple-touch-icon" sizes="76x76" href="/img/icon.png">
-  <link rel="icon" href="/img/icon.png">
+  <link rel="icon" href="/wt/mark.svg">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, shrink-to-fit=no">
   <meta http-equiv="x-ua-compatible" content="ie=edge">
   
@@ -16,14 +16,14 @@
   
   <meta name="theme-color" content="#2f4154">
   <meta name="author" content="陈文茂">
-  <meta name="keywords" content="python,eco">
+  <meta name="keywords" content="陈文茂,文茂Talk,AI,独立开发,环境咨询,GIS">
   <meta name="referrer" content="no-referrer" />
   
     <meta name="description" content="背景Dem 是非常重要的数据，30 m 的精度也是最容易获取的，目前有很多种方式可以获取，比如地理空间数据云，今天介绍用 QGIS插件获取。这种方式的最大优势是方便快捷，当我们有评价区域范围图层时，更加方便。 插件下载与安装插件-管理并安装插件-搜索下载OpenTopography DEM Downloader 注册账号并获取 key操作非常简单，没有限制，国内能访问，但有点慢。myOpenT">
 <meta property="og:type" content="article">
 <meta property="og:title" content="QGIS DEM数据快速获取">
 <meta property="og:url" content="https://maoyu92.github.io/2024/05/22/02%20%E7%94%9F%E6%80%81%E7%8E%AF%E5%A2%83/QGIS%20DEM%E6%95%B0%E6%8D%AE%E5%BF%AB%E9%80%9F%E8%8E%B7%E5%8F%96/index.html">
-<meta property="og:site_name" content="wallflowers">
+<meta property="og:site_name" content="文茂Talk">
 <meta property="og:description" content="背景Dem 是非常重要的数据，30 m 的精度也是最容易获取的，目前有很多种方式可以获取，比如地理空间数据云，今天介绍用 QGIS插件获取。这种方式的最大优势是方便快捷，当我们有评价区域范围图层时，更加方便。 插件下载与安装插件-管理并安装插件-搜索下载OpenTopography DEM Downloader 注册账号并获取 key操作非常简单，没有限制，国内能访问，但有点慢。myOpenT">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://gitee.com/chenwenmao/picbed/raw/master/img/202405221855383.png">
@@ -35,14 +35,14 @@
 <meta property="og:image" content="https://gitee.com/chenwenmao/picbed/raw/master/img/202406181607135.png">
 <meta property="article:published_time" content="2024-05-22T10:36:00.000Z">
 <meta property="article:modified_time" content="2024-05-22T10:36:00.000Z">
-<meta property="article:author" content="wenmao">
-<meta property="article:tag" content="arcgis">
+<meta property="article:author" content="陈文茂">
 <meta property="article:tag" content="水文分析">
+<meta property="article:tag" content="arcgis">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://gitee.com/chenwenmao/picbed/raw/master/img/202405221855383.png">
   
   
-  <title>QGIS DEM数据快速获取 - wallflowers</title>
+  <title>QGIS DEM数据快速获取 - 文茂Talk</title>
 
   <link  rel="stylesheet" href="https://lib.baomitu.com/twitter-bootstrap/4.6.1/css/bootstrap.min.css" />
 
@@ -146,7 +146,7 @@
   <nav id="navbar" class="navbar fixed-top  navbar-expand-lg navbar-dark scrolling-navbar">
   <div class="container">
     <a class="navbar-brand" href="/">
-      <strong>wallflowers</strong>
+      <strong>文茂Talk</strong>
     </a>
 
     <button id="navbar-toggler-btn" class="navbar-toggler" type="button" data-toggle="collapse"
@@ -167,6 +167,30 @@
               <a class="nav-link" href="/" target="_self">
                 <i class="iconfont icon-home-fill"></i>
                 <span>首页</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/columns/" target="_self">
+                
+                <span>专栏</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/portfolio/" target="_self">
+                
+                <span>作品集</span>
               </a>
             </li>
           
@@ -212,9 +236,9 @@
           
           
             <li class="nav-item">
-              <a class="nav-link" href="/about/" target="_self">
+              <a class="nav-link" href="/author/" target="_self">
                 <i class="iconfont icon-user-fill"></i>
-                <span>关于</span>
+                <span>关于我</span>
               </a>
             </li>
           
@@ -375,9 +399,9 @@
     <div class="post-meta">
       <i class="iconfont icon-tags"></i>
       
-        <a href="/tags/arcgis/" class="print-no-link">#arcgis</a>
-      
         <a href="/tags/%E6%B0%B4%E6%96%87%E5%88%86%E6%9E%90/" class="print-no-link">#水文分析</a>
+      
+        <a href="/tags/arcgis/" class="print-no-link">#arcgis</a>
       
     </div>
   

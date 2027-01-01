@@ -8,7 +8,7 @@
 <head>
   <meta charset="UTF-8">
   <link rel="apple-touch-icon" sizes="76x76" href="/img/icon.png">
-  <link rel="icon" href="/img/icon.png">
+  <link rel="icon" href="/wt/mark.svg">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, shrink-to-fit=no">
   <meta http-equiv="x-ua-compatible" content="ie=edge">
   
@@ -16,14 +16,14 @@
   
   <meta name="theme-color" content="#2f4154">
   <meta name="author" content="陈文茂">
-  <meta name="keywords" content="python,eco">
+  <meta name="keywords" content="陈文茂,文茂Talk,AI,独立开发,环境咨询,GIS">
   <meta name="referrer" content="no-referrer" />
   
     <meta name="description" content="最近 MCP (Model Context Protocol) 概念大火，我也抽空学习了 MCP 的相关知识。今天，就让我们从 Cherry Studio 入手，快速了解并掌握 MCP 的基本用法。 什么是 MCP？简单来说，MCP 是一种接口协议，它是连接 API 和大模型的桥梁。通过 MCP，我们可以调用和操作第三方工具，从而扩展大模型的能力边界。 MCP 让大模型不再局限于预训练的知识">
 <meta property="og:type" content="article">
 <meta property="og:title" content="从Cherry Studio 入门 MCP 为大模型插上翅膀">
 <meta property="og:url" content="https://maoyu92.github.io/2025/03/22/06%20%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD/%E4%BB%8ECherry%20Studio%20%E5%85%A5%E9%97%A8%20MCP%EF%BC%8C%20%E4%B8%BA%E5%A4%A7%E6%A8%A1%E5%9E%8B%E6%8F%92%E4%B8%8A%E7%BF%85%E8%86%80/index.html">
-<meta property="og:site_name" content="wallflowers">
+<meta property="og:site_name" content="文茂Talk">
 <meta property="og:description" content="最近 MCP (Model Context Protocol) 概念大火，我也抽空学习了 MCP 的相关知识。今天，就让我们从 Cherry Studio 入手，快速了解并掌握 MCP 的基本用法。 什么是 MCP？简单来说，MCP 是一种接口协议，它是连接 API 和大模型的桥梁。通过 MCP，我们可以调用和操作第三方工具，从而扩展大模型的能力边界。 MCP 让大模型不再局限于预训练的知识">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://gitee.com/chenwenmao/picbed/raw/master/img/%E5%B1%80%E9%83%A8%E6%88%AA%E5%8F%96_20250322_143713.png">
@@ -37,7 +37,7 @@
 <meta property="og:image" content="https://gitee.com/chenwenmao/picbed/raw/master/img/20250322184317395.png">
 <meta property="article:published_time" content="2025-03-22T08:53:00.000Z">
 <meta property="article:modified_time" content="2025-03-22T08:53:00.000Z">
-<meta property="article:author" content="wenmao">
+<meta property="article:author" content="陈文茂">
 <meta property="article:tag" content="AIGC">
 <meta property="article:tag" content="cherry_studio">
 <meta property="article:tag" content="mcp">
@@ -45,7 +45,7 @@
 <meta name="twitter:image" content="https://gitee.com/chenwenmao/picbed/raw/master/img/%E5%B1%80%E9%83%A8%E6%88%AA%E5%8F%96_20250322_143713.png">
   
   
-  <title>从Cherry Studio 入门 MCP 为大模型插上翅膀 - wallflowers</title>
+  <title>从Cherry Studio 入门 MCP 为大模型插上翅膀 - 文茂Talk</title>
 
   <link  rel="stylesheet" href="https://lib.baomitu.com/twitter-bootstrap/4.6.1/css/bootstrap.min.css" />
 
@@ -149,7 +149,7 @@
   <nav id="navbar" class="navbar fixed-top  navbar-expand-lg navbar-dark scrolling-navbar">
   <div class="container">
     <a class="navbar-brand" href="/">
-      <strong>wallflowers</strong>
+      <strong>文茂Talk</strong>
     </a>
 
     <button id="navbar-toggler-btn" class="navbar-toggler" type="button" data-toggle="collapse"
@@ -170,6 +170,30 @@
               <a class="nav-link" href="/" target="_self">
                 <i class="iconfont icon-home-fill"></i>
                 <span>首页</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/columns/" target="_self">
+                
+                <span>专栏</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/portfolio/" target="_self">
+                
+                <span>作品集</span>
               </a>
             </li>
           
@@ -215,9 +239,9 @@
           
           
             <li class="nav-item">
-              <a class="nav-link" href="/about/" target="_self">
+              <a class="nav-link" href="/author/" target="_self">
                 <i class="iconfont icon-user-fill"></i>
-                <span>关于</span>
+                <span>关于我</span>
               </a>
             </li>
           

@@ -8,7 +8,7 @@
 <head>
   <meta charset="UTF-8">
   <link rel="apple-touch-icon" sizes="76x76" href="/img/icon.png">
-  <link rel="icon" href="/img/icon.png">
+  <link rel="icon" href="/wt/mark.svg">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, shrink-to-fit=no">
   <meta http-equiv="x-ua-compatible" content="ie=edge">
   
@@ -16,14 +16,14 @@
   
   <meta name="theme-color" content="#2f4154">
   <meta name="author" content="陈文茂">
-  <meta name="keywords" content="python,eco">
+  <meta name="keywords" content="陈文茂,文茂Talk,AI,独立开发,环境咨询,GIS">
   <meta name="referrer" content="no-referrer" />
   
     <meta name="description" content="0 引言随着水质自动站的普及，监测频次越来越高，自动监测越来越准确。水质站点增多，连续的水质监测数据，给水质预测提供更多的训练基础。长短时记忆网络(LSTM)适用于多变量、连续、自相关的数据预测。人工神经网络模型特点为的非线性映射，是广泛应用的水质预测方法。   1.长短时记忆网络(LSTM)介绍1.1起源1997年，Hochreiter等提出了长短时记忆网络(LSTM)，作为深度学习的一种，">
 <meta property="og:type" content="article">
 <meta property="og:title" content="LSTM水质预测模型实践">
 <meta property="og:url" content="https://maoyu92.github.io/2024/07/03/01%20%E6%97%B6%E9%97%B4%E5%BA%8F%E5%88%97/LSTM%E6%B0%B4%E8%B4%A8%E9%A2%84%E6%B5%8B%E6%A8%A1%E5%9E%8B%E5%AE%9E%E8%B7%B5/index.html">
-<meta property="og:site_name" content="wallflowers">
+<meta property="og:site_name" content="文茂Talk">
 <meta property="og:description" content="0 引言随着水质自动站的普及，监测频次越来越高，自动监测越来越准确。水质站点增多，连续的水质监测数据，给水质预测提供更多的训练基础。长短时记忆网络(LSTM)适用于多变量、连续、自相关的数据预测。人工神经网络模型特点为的非线性映射，是广泛应用的水质预测方法。   1.长短时记忆网络(LSTM)介绍1.1起源1997年，Hochreiter等提出了长短时记忆网络(LSTM)，作为深度学习的一种，">
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://cdn.nlark.com/yuque/0/2022/png/681168/1663652672734-10851708-7675-40c3-80f4-0abab324b2c2.png#averageHue=%23efefef&clientId=ufe0eeb19-9d7f-4&from=paste&height=504&id=u21eaafa6&originHeight=504&originWidth=857&originalType=binary&ratio=1&rotation=0&showTitle=true&size=69788&status=done&style=none&taskId=u80d6d931-8107-43cd-9531-08bd4184918&title=%E5%9B%BE1%20LSTM%20%E8%AE%B0%E5%BF%86%E4%BD%93%E7%A4%BA%E6%84%8F%E5%9B%BE&width=857">
@@ -37,13 +37,13 @@
 <meta property="og:image" content="https://cdn.nlark.com/yuque/0/2022/png/681168/1663750153213-46506788-4bb8-4d26-83af-9f7662d09818.png#averageHue=%23fcfbfb&clientId=u7a4f3748-f2cd-4&from=paste&height=576&id=uba2f3d8e&originHeight=576&originWidth=1237&originalType=binary&ratio=1&rotation=0&showTitle=true&size=50652&status=done&style=none&taskId=u09e53097-9ce9-475d-bb56-d1e9eb9e240&title=%E6%B0%A8%E6%B0%AE%E9%A2%84%E6%B5%8B%E7%BB%93%E6%9E%9C&width=1237">
 <meta property="article:published_time" content="2024-07-03T10:46:00.000Z">
 <meta property="article:modified_time" content="2024-07-03T10:46:00.000Z">
-<meta property="article:author" content="wenmao">
-<meta property="article:tag" content="python,eco">
+<meta property="article:author" content="陈文茂">
+<meta property="article:tag" content="陈文茂,文茂Talk,AI,独立开发,环境咨询,GIS">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://cdn.nlark.com/yuque/0/2022/png/681168/1663652672734-10851708-7675-40c3-80f4-0abab324b2c2.png#averageHue=%23efefef&clientId=ufe0eeb19-9d7f-4&from=paste&height=504&id=u21eaafa6&originHeight=504&originWidth=857&originalType=binary&ratio=1&rotation=0&showTitle=true&size=69788&status=done&style=none&taskId=u80d6d931-8107-43cd-9531-08bd4184918&title=%E5%9B%BE1%20LSTM%20%E8%AE%B0%E5%BF%86%E4%BD%93%E7%A4%BA%E6%84%8F%E5%9B%BE&width=857">
   
   
-  <title>LSTM水质预测模型实践 - wallflowers</title>
+  <title>LSTM水质预测模型实践 - 文茂Talk</title>
 
   <link  rel="stylesheet" href="https://lib.baomitu.com/twitter-bootstrap/4.6.1/css/bootstrap.min.css" />
 
@@ -147,7 +147,7 @@
   <nav id="navbar" class="navbar fixed-top  navbar-expand-lg navbar-dark scrolling-navbar">
   <div class="container">
     <a class="navbar-brand" href="/">
-      <strong>wallflowers</strong>
+      <strong>文茂Talk</strong>
     </a>
 
     <button id="navbar-toggler-btn" class="navbar-toggler" type="button" data-toggle="collapse"
@@ -168,6 +168,30 @@
               <a class="nav-link" href="/" target="_self">
                 <i class="iconfont icon-home-fill"></i>
                 <span>首页</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/columns/" target="_self">
+                
+                <span>专栏</span>
+              </a>
+            </li>
+          
+        
+          
+          
+          
+          
+            <li class="nav-item">
+              <a class="nav-link" href="/portfolio/" target="_self">
+                
+                <span>作品集</span>
               </a>
             </li>
           
@@ -213,9 +237,9 @@
           
           
             <li class="nav-item">
-              <a class="nav-link" href="/about/" target="_self">
+              <a class="nav-link" href="/author/" target="_self">
                 <i class="iconfont icon-user-fill"></i>
-                <span>关于</span>
+                <span>关于我</span>
               </a>
             </li>
           
